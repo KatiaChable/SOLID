@@ -34,7 +34,7 @@ Estos pueden estar en diferentes lenguajes siempre y cuando se puedan explicar l
 - Flyweight
 
 ### Bloque 4
-- - Patrones de diseño de comportamiento
+- Patrones de diseño de comportamiento
 - Observer
 - Chain of responsability
 - Strategy
