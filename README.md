@@ -23,7 +23,7 @@ Estos pueden estar en diferentes lenguajes siempre y cuando se puedan explicar l
 - Prototype
 - Object Pool
 
-## Bloque 3
+### Bloque 3
 - Patrones de diseño estructurales
 - Adapter
 - Decorator
