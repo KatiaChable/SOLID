@@ -1,0 +1,14 @@
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\bin\Debug\net10.0\Ixhua.exe
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\bin\Debug\net10.0\Ixhua.deps.json
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\bin\Debug\net10.0\Ixhua.runtimeconfig.json
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\bin\Debug\net10.0\Ixhua.dll
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\bin\Debug\net10.0\Ixhua.pdb
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.AssemblyInfoInputs.cache
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.AssemblyInfo.cs
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.csproj.CoreCompileInputs.cache
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.dll
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\refint\Ixhua.dll
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.pdb
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\Ixhua.genruntimeconfig.cache
+C:\Users\holak\OneDrive\Escritorio\SOLID\Clases clases abstractas e interfaces\Ixhua\obj\Debug\net10.0\ref\Ixhua.dll
