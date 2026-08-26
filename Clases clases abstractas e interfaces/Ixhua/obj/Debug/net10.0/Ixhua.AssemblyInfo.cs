@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ixhua")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3451f5650236392e960baa850ec6e5ecf4f70544")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ixhua")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ixhua")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
