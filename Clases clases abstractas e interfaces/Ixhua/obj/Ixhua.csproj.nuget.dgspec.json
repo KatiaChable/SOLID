@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\holak\\OneDrive\\Escritorio\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj": {}
+    "C:\\Users\\holak\\Desktop\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj": {}
   },
   "projects": {
-    "C:\\Users\\holak\\OneDrive\\Escritorio\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj": {
+    "C:\\Users\\holak\\Desktop\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\holak\\OneDrive\\Escritorio\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj",
+        "projectUniqueName": "C:\\Users\\holak\\Desktop\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj",
         "projectName": "Ixhua",
-        "projectPath": "C:\\Users\\holak\\OneDrive\\Escritorio\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj",
+        "projectPath": "C:\\Users\\holak\\Desktop\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\Ixhua.csproj",
         "packagesPath": "C:\\Users\\holak\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\holak\\OneDrive\\Escritorio\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\obj\\",
+        "outputPath": "C:\\Users\\holak\\Desktop\\SOLID\\Clases clases abstractas e interfaces\\Ixhua\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\holak\\AppData\\Roaming\\NuGet\\NuGet.Config"
