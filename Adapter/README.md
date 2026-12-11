@@ -1,6 +1,6 @@
 # Patrón Adapter — C++ y Python
 
-El archivo de clase incluye solamente la implementación en Python.
+La implementación en C++ procede de [VVANEGZ/SOLID](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/adapter/cpp).
 
 Repositorio didáctico del patrón de diseño **Adapter** con un caso de finanzas. Hay dos
 módulos existentes que **no se pueden modificar** y que hablan "idiomas" distintos; el
@@ -103,7 +103,7 @@ Es uno de sus 7 patrones estructurales y también se conoce como *Wrapper*.
 ```
 .
 ├── README.md
-├── docs/                      Documentación: diagrama de clases en Mermaid
+├── diagrama_clases.md          Diagrama de clases en Mermaid
 ├── cpp/
 │   ├── Makefile               Objetivos: all, run, test, clean
 │   ├── include/

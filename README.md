@@ -78,6 +78,37 @@ Las prácticas son ejemplos presentados por compañeros de clase. Las que se rec
 | [Adapter](./Adapter/) | [Ver carpeta original](https://github.com/omarruiz31/Tecnolgias/tree/979c199eee394672ab0b4bd6454d02ee026a22f4/Patrones/Adapter) |
 | [Decorator](./Decorator/) | [Ver carpeta original](https://github.com/omarruiz31/Tecnolgias/tree/979c199eee394672ab0b4bd6454d02ee026a22f4/Patrones/Decorator) |
 
-El ZIP contiene Adapter en Python y versiones parciales de Prototype, del Singleton de Rafa y del ejemplo de inversión de dependencias de Sanji. Se conservaron como material de clase.
+El primer ZIP aportó Adapter en Python y borradores de Prototype, del Singleton de Rafa y de la práctica de Sanji sobre inversión de dependencias.
 
 La versión de Factory de Alexa y las dos versiones de Liskov requieren correcciones para compilar. En Singleton, el ejemplo de Vaughan crea un almacén nuevo en cada acceso a la propiedad de instancia.
+
+## Prácticas del segundo repositorio
+
+Estos ejemplos de clase se incorporaron desde [VVANEGZ/SOLID](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321). Cada enlace de origen apunta a la versión del repositorio incluida en el segundo ZIP.
+
+| Tema | Procedencia |
+| --- | --- |
+| [Abstract Factory](./AbstractFactory/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/AbstractFactory) |
+| [Object Pool](./ObjectPool/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/ObjectPool) |
+| [Proxy](./Proxy/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Proxy) |
+| [Facade](./Facade/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Facade) |
+| [Observer](./Observer/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Observer) |
+| [Chain of Responsibility](./ChainOfResponsibility/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/ChainOfResponsibility) |
+| [Strategy](./Strategy/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Strategy) |
+| [Interpreter](./Interpreter/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Interpreter) |
+| [Template Method](./Template/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Template) |
+| [Mediator](./Mediator/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Mediator) |
+| [Command](./Command/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Command) |
+| [State](./State/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/State) |
+| [Visitor](./Visitor/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Visitor) |
+| [Iterator](./Iterator/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Iterator) |
+| [Adapter en C++](./Adapter/cpp/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/adapter/cpp) |
+| [Ejemplo introductorio de Builder](./Builder/SinBuilder/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Builder) |
+| [Factory Method (Alexa, versión completa)](./Factory/Alexa%20completo/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/factory/EjemploBuenoAlexa) |
+| [Prototype con copia profunda](./Prototype/Copia%20profunda/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Prototype_bueno) |
+| [Prototype con copia superficial](./Prototype/Copia%20superficial/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/Prototype_defectuoso) |
+| [Singleton con instancia compartida](./Singleton/SingletonBueno/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/DESIGN_PATTERNS/singleton/SingletonBueno) |
+| [Liskov (Eve, ejemplo ejecutable)](./Liskov%20Substitution%20Principle/Eve%20-%20Banco/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/SOLID/B6liskov/exercise01EveJava/Banco) |
+| [Inversión de dependencias (Sanji, versión completa)](./Dependency%20Inversion/Sanji%20completo/) | [Ver carpeta original](https://github.com/VVANEGZ/SOLID/tree/fec94d99290555f3c4619ca4d0380faa8d0aa321/SOLID/B8DIP/buenoSanji) |
+
+Los proyectos de C# de esta lista usan .NET 10. Para ejecutar uno, entra a su carpeta y usa `dotnet run`.
